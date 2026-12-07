@@ -14,5 +14,3 @@ A plain static site (HTML, CSS, a little JavaScript). No build step.
 | /404.html | Any unknown URL |
 
 Hosting: GitHub Pages, from the root of the `main` branch. The `CNAME` file holds the domain.
-
-The five case-study pages are encrypted with StatiCrypt (AES-256) and unlock in the browser with the portfolio password. "Remember me" is on by default, so one entry unlocks all of them for 30 days. The home page, the Breeze page and the 404 page are public.
