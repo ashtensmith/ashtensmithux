@@ -52,7 +52,7 @@ html{scroll-behavior:smooth}
 <style>
 
 body{margin:0}
-.ath{--ink:#2A2A2A;--grey:#7C7A76;--soft:#F4F2EE;--wash:linear-gradient(135deg,#FDF3EC 0%,#F7F1F3 50%,#F1EFF9 100%);--line:#E8E5DF;--hover:#D3CFC7;background:#FFFFFF;color:var(--ink);font-family:'Helvetica Neue','Inter',Helvetica,Arial,sans-serif;font-size:16px;line-height:24px}
+.ath{--ink:#2A2A2A;--grey:#7C7A76;--soft:#F4F2EE;--wash:linear-gradient(135deg,#FDF3EC 0%,#F7F1F3 50%,#F1EFF9 100%);--line:#E8E5DF;--hover:#D3CFC7;--bg:linear-gradient(135deg,#FDF3EC 0%,#F7F1F3 50%,#F1EFF9 100%);--card:rgba(255,255,255,.5);--cardline:rgba(42,42,42,.07);--navbg:var(--card);--navink:#2A2A2A;background:var(--bg);color:var(--ink);min-height:100%;font-family:'Helvetica Neue','Inter',Helvetica,Arial,sans-serif;font-size:16px;line-height:24px}
 .ath *{box-sizing:border-box}
 .ath a{color:inherit}
 .ath .disp{font-family:'Oswald','Arial Narrow',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:0.005em;line-height:0.98;margin:0}
@@ -66,18 +66,18 @@ body{margin:0}
 .ath .pill.white:hover{background:#E5E5E5;border-color:#E5E5E5}
 .ath .nav a{text-decoration:none;font-size:16px;font-weight:500;padding:8px 12px;border-bottom:2px solid transparent}
 .ath .nav a:hover{border-bottom-color:var(--ink)}
-.ath .wm-row:hover{background:var(--wash)}
+.ath .wm-row:hover{background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline)}
 .ath .tile{display:block;text-decoration:none}
-.ath .tile .shot{position:relative;background:var(--wash);overflow:hidden;border-radius:12px}
+.ath .tile .shot{position:relative;background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);border:1px solid var(--cardline);overflow:hidden;border-radius:12px}
 .ath .tile .shot img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .ath .tile:hover .shot img{transform:scale(1.035)}
 .ath .meta{font-size:16px;line-height:24px;color:var(--grey);margin:0}
 .ath .tname{font-size:16px;line-height:24px;font-weight:500;margin:0;color:var(--ink)}
-.ath .round{width:48px;height:48px;border-radius:50%;border:none;background:var(--wash);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink)}
+.ath .round{width:48px;height:48px;border-radius:50%;border:none;background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink)}
 .ath .round:hover{background:var(--line)}
 .ath .round[aria-disabled="true"]{opacity:.35;cursor:default}
 .ath .badge{display:inline-block;font-size:14px;font-weight:500;color:#D30005}
-.ath .marq{position:relative;overflow:hidden;background:var(--wash);color:var(--ink);white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ath .marq{position:relative;overflow:hidden;background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline);color:var(--ink);white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .ath .marq-track{display:inline-flex;gap:0;padding:18px 0;animation:ath-marq 60s linear infinite}
 .ath .marq-track span,.ath .marq-track i{margin-right:48px}
 .ath .marq-track span{font-family:'Oswald','Arial Narrow',sans-serif;font-weight:500;font-size:32px;line-height:1;text-transform:uppercase}
@@ -103,42 +103,45 @@ body{margin:0}
 .ath .sec{padding-top:112px;display:flex;flex-direction:column;gap:20px}
 .ath .two{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
 .ath .fig{margin:0;display:flex;flex-direction:column;gap:12px}
-.ath .fig .pan{background:var(--wash);border-radius:12px;padding:40px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ath .fig .pan{background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline);border-radius:12px;padding:40px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .ath .fig img{display:block;max-width:100%;height:auto;border-radius:6px}
 .ath .fig figcaption{font-size:14px;line-height:20px;color:var(--grey)}
 .ath .grid{display:grid;gap:16px;margin-top:12px}
 .ath .quote{margin:8px 0;font-family:'Oswald','Arial Narrow',sans-serif;font-weight:500;text-transform:uppercase;font-size:40px;line-height:1.05;max-width:24ch}
 .ath .quote small{display:block;margin-top:12px;font-family:'Helvetica Neue','Inter',Helvetica,Arial,sans-serif;text-transform:none;font-size:16px;font-weight:400;color:var(--grey)}
 .ath .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:72px}
-.ath .stat{background:var(--wash);border-radius:12px;padding:28px 28px 30px;display:flex;flex-direction:column;gap:8px}
+.ath .stat{background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline);border-radius:12px;padding:28px 28px 30px;display:flex;flex-direction:column;gap:8px}
 .ath .stat b{font-family:'Oswald','Arial Narrow',sans-serif;font-weight:500;font-size:56px;line-height:1;text-transform:uppercase}
 .ath .stat span{font-size:16px;line-height:24px;color:var(--grey)}
 .ath .seg{display:inline-flex;padding:4px;border-radius:30px;background:var(--soft);gap:4px}
 .ath .seg button{min-height:36px;padding:0 18px;border:0;border-radius:30px;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
-.ath .cmp{position:relative;background:var(--wash);border-radius:12px;overflow:hidden}
+.ath .cmp{position:relative;background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline);border-radius:12px;overflow:hidden}
 .ath .cmp img{position:absolute;inset:0;margin:auto;width:auto;height:auto;max-width:calc(100% - 80px);max-height:calc(100% - 80px);object-fit:contain;transition:opacity .45s ease}
 .ath .ph{border:1.5px dashed #C9C4BA;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:8px;justify-content:center;background:#FBFAF7}
 .ath .ph b{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#D30005;font-weight:500}
 .ath .ph span{font-size:16px;line-height:24px;color:var(--ink)}
 .ath .hole{color:#D30005}
 .ath .card3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:12px}
-.ath .c{background:var(--wash);border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.ath .c{background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline);border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:12px}
 .ath .c h3{margin:0;font-family:'Oswald','Arial Narrow',sans-serif;font-weight:500;text-transform:uppercase;font-size:28px;line-height:1.05}
 .ath .c p{margin:0;font-size:16px;line-height:25px;color:var(--grey)}
 .ath .tabbtn{min-height:40px;padding:0 18px;border-radius:30px;border:1.5px solid var(--hover);background:#FFFFFF;font:inherit;font-size:15px;font-weight:500;color:var(--ink);cursor:pointer}
 .ath .pbtn{display:flex;gap:12px;align-items:baseline;width:100%;text-align:left;padding:10px 14px;min-height:44px;border:0;border-radius:8px;background:transparent;font:inherit;font-size:15px;line-height:21px;color:var(--grey);cursor:pointer}
 .ath .pbtn:hover{background:var(--soft);color:var(--ink)}
 .ath .pbtn span{font-size:12px;font-weight:500;color:var(--grey);min-width:20px}
-.ath .next{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:40px;border-radius:14px;background:var(--wash);text-decoration:none;margin-top:120px}
+.ath .next{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:40px;border-radius:14px;background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline);text-decoration:none;margin-top:120px}
 .ath .next:hover{filter:brightness(.98)}
 
+.ath .topnav .nav a:hover{border-bottom-color:var(--navink)}
+.ath .topnav .nav .pill.dark{background:var(--navink);color:var(--navbg);border-color:var(--navink)}
+.ath .topnav :focus-visible{outline-color:var(--navink)}
 </style>
 
 </head>
 <body>
 
 <div class="ath">
-<header class="gut" style="height:64px;display:flex;align-items:center;justify-content:space-between">
+<header class="gut topnav" style="height:64px;display:flex;align-items:center;justify-content:space-between;background:var(--navbg);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);border-bottom:1px solid rgba(42,42,42,.1);color:var(--navink);position:sticky;top:0;z-index:30">
 <a href="/" class="disp" style="font-size:28px;text-decoration:none">Ashten Smith</a>
 <nav aria-label="Main" class="nav" style="display:flex;align-items:center;gap:8px">
 <div style="position:relative">
@@ -166,11 +169,11 @@ body{margin:0}
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
 <a href="/b2b-checkout/" class="tile"><span class="shot" style="display:block;height:360px"><img src="/assets/ab2e8e24ae7cc2138f98494944cab139.png" alt="" style="padding:32px"></span><span style="display:block;padding-top:14px"><span class="tname" style="display:block">A best-in-class B2B checkout</span><span class="meta" style="display:block">HubSpot Commerce</span></span></a>
 <a href="/storedpaymentmethods/" class="tile"><span class="shot" style="display:block;height:360px;background:#F4F2EE"><img src="/assets/6c896c9c50726183d4544ae3d7dd7ac2.png" alt="" style="padding:40px"></span><span style="display:block;padding-top:14px"><span class="tname" style="display:block">Stored payment methods</span><span class="meta" style="display:block">HubSpot Commerce · Payments</span></span></a>
-<a href="/resident-page/" class="tile"><span class="shot" style="display:block;height:360px;background:var(--wash)"><img src="/assets/2f2c54da4dc7a6eb31d2f9322c6bdac5.png" alt="" style="padding:24px"></span><span style="display:block;padding-top:14px"><span class="tname" style="display:block">Resident page redesign</span><span class="meta" style="display:block">AppFolio</span></span></a>
+<a href="/resident-page/" class="tile"><span class="shot" style="display:block;height:360px;background:var(--card);-webkit-backdrop-filter:blur(18px) saturate(1.1);backdrop-filter:blur(18px) saturate(1.1);box-shadow:inset 0 0 0 1px var(--cardline)"><img src="/assets/2f2c54da4dc7a6eb31d2f9322c6bdac5.png" alt="" style="padding:24px"></span><span style="display:block;padding-top:14px"><span class="tname" style="display:block">Resident page redesign</span><span class="meta" style="display:block">AppFolio</span></span></a>
 </div>
 </section>
 </main>
-<footer class="foot gut" style="margin-top:120px;background:var(--wash);color:#2A2A2A;padding-top:56px;padding-bottom:32px">
+<footer class="foot gut" style="margin-top:120px;background:var(--card);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--cardline);color:#2A2A2A;padding-top:56px;padding-bottom:32px">
 <div style="display:grid;grid-template-columns:repeat(3,220px) 1fr;gap:24px">
 <div style="display:flex;flex-direction:column;gap:12px"><span class="disp" style="font-size:18px">Work</span><span class="sub" style="display:flex;flex-direction:column;gap:8px"><a href="/b2b-checkout/">B2B checkout</a><a href="/storedpaymentmethods/">Stored payment methods</a><a href="/utility-management/">Utility management</a><a href="/resident-page/">Resident page redesign</a><a href="/failing-fast-in-online-leasing/">Online leasing</a></span></div>
 <div style="display:flex;flex-direction:column;gap:12px"><span class="disp" style="font-size:18px">About</span><span class="sub" style="display:flex;flex-direction:column;gap:8px"><a href="/#about">Background</a><a href="/Ashten_Smith_Resume.pdf" target="_blank" rel="noopener">Resume</a></span></div>
